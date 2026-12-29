@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist calculator keypad emblem inside safe zone -->
+    <path
+        android:fillColor="#202B3A"
+        android:pathData="M34,24h40c5.5,0 10,4.5 10,10v40c0,5.5 -4.5,10 -10,10H34c-5.5,0 -10,-4.5 -10,-10V34c0,-5.5 4.5,-10 10,-10z" />
+    <!-- Plus -->
+    <path
+        android:fillColor="#E9EEF5"
+        android:pathData="M42,35h4v14h-4zM37,40h14v4H37z" />
+    <!-- Minus -->
+    <path
+        android:fillColor="#E9EEF5"
+        android:pathData="M59,40h14v4H59z" />
+    <!-- Multiply -->
+    <path
+        android:fillColor="#E9EEF5"
+        android:pathData="M38.5,61l3,-3 4.5,4.5 4.5,-4.5 3,3 -4.5,4.5 4.5,4.5 -3,3 -4.5,-4.5 -4.5,4.5 -3,-3 4.5,-4.5z" />
+    <!-- Equals highlight -->
+    <path
+        android:fillColor="#6BB5FF"
+        android:pathData="M58,56h16c2.2,0 4,1.8 4,4v12c0,2.2 -1.8,4 -4,4H58c-2.2,0 -4,-1.8 -4,-4V60c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#06213D"
+        android:pathData="M60,62h12v3H60zM60,68h12v3H60z" />
+</vector>

@@ -1,0 +1,30 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine & IDE config
+local.properties
+.idea/
+.DS_Store
+Thumbs.db
+
+# Signing secrets (NEVER commit!)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Logs & temp
+*.log
+*.hprof
+*.apk
+*.aab
+!release-notes/
+
+# Gradle caches inside container
+.gradle-user-home/
