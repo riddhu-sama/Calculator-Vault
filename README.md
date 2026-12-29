@@ -28,7 +28,17 @@ Offline-first native Android calculator (`com.calculatorvault.app`) with a PIN-g
    (Or pass `--release` to also build `assembleRelease` and `bundleRelease`.)
 4. In the Codespaces Explorer, right-click `app/build/outputs/apk/debug/app-debug.apk` → **Download…**.
 
+## Project Website (GitHub Pages)
+Static landing page and privacy policy live in `site/` (`index.html`, `privacy.html`, `styles.css`, `script.js`, `favicon.svg`) and deploy automatically via `.github/workflows/deploy-pages.yml`.
+
+1. On GitHub, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+2. Push to `main` (or trigger **Deploy Calculator Vault Website** in the **Actions** tab).
+3. Your site will be published at:
+   `https://riddhu-sama.github.io/Calculator-Vault/` (and privacy policy at `/privacy.html`).
+4. To make the **Download APK** button point directly to a public installable APK (no GitHub login required), create a **GitHub Release** (`Releases → Draft a new release`) and attach `app-debug.apk` or a signed `app-release.apk`.
+
 ## Project Layout
+- `site/` — GitHub Pages landing website & hosted privacy policy
 - `app/src/main/java/com/calculatorvault/app/core/` — typed errors, session manager, DI container, buffer clearing, formatters
 - `app/src/main/java/com/calculatorvault/app/domain/` — models, `CalculatorEngine`, `PinEntryEvaluator`
 - `app/src/main/java/com/calculatorvault/app/security/` — `CryptoEngine`, `VaultKeyHierarchy`, `KeystoreKeyManager`, `PinManager`, `BiometricHelper`
